@@ -1,0 +1,13 @@
+how to operate:
+	we need two terminals.
+	in the first, we launch the file using the command:
+	 ros2 launch odometer launch_file.py
+	it initializes the odometer node and the rviz2.
+	
+	in the second, we run the gesture recognition node, using the command:
+		ros2 run gesture_control gesture_control
+		Attention! we run it in a python vm!
+		to use it, we need to source our workspace!
+		source ~/gesture_env/bin/activate
+	
+	
